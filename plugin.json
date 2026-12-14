@@ -1,0 +1,63 @@
+{
+  "id": "zhuzhengjun.musicsquare",
+  "name": "皮卡丘的音乐站 MusicSquare",
+  "version": "0.1.0",
+  "description": "用 MusicSquare 的公共接口聚合网易云、QQ、酷我、JOOX 四个音源，搜索、播放与歌词都免登录。",
+  "author": { "name": "zhuzhengjundev" },
+  "minAppVersion": "3.0.0",
+  "main": "index.js",
+  "playback": "stream",
+  "searchKinds": ["tracks"],
+  "permissions": {
+    "network": ["api.qijieya.cn", "c.y.qq.com", "api.vkeys.cn", "oiapi.net", "apicx.asia"]
+  },
+  "settings": [
+    {
+      "key": "quality",
+      "label": "音质偏好",
+      "type": "select",
+      "options": [
+        { "value": "", "label": "跟随播放器" },
+        { "value": "lossless", "label": "无损（有 FLAC 才用）" },
+        { "value": "high", "label": "高音质 320K" },
+        { "value": "standard", "label": "标准 128K" }
+      ]
+    },
+    {
+      "key": "src_netease",
+      "label": "搜索：网易云",
+      "type": "select",
+      "options": [
+        { "value": "", "label": "开启" },
+        { "value": "off", "label": "关闭" }
+      ]
+    },
+    {
+      "key": "src_qq",
+      "label": "搜索：QQ 音乐",
+      "type": "select",
+      "options": [
+        { "value": "", "label": "开启" },
+        { "value": "off", "label": "关闭" }
+      ]
+    },
+    {
+      "key": "src_kuwo",
+      "label": "搜索：酷我",
+      "type": "select",
+      "options": [
+        { "value": "", "label": "开启" },
+        { "value": "off", "label": "关闭" }
+      ]
+    },
+    {
+      "key": "src_joox",
+      "label": "搜索：JOOX",
+      "type": "select",
+      "options": [
+        { "value": "", "label": "开启" },
+        { "value": "off", "label": "关闭" }
+      ]
+    }
+  ]
+}
